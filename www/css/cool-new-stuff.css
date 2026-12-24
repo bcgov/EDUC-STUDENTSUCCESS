@@ -69,27 +69,9 @@
     padding: 30px 30px 30px 60px;
 }
 
-.cns-graphic-bg {
-    position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 80px;
-    background-color: #e6f7f7; /* Very light teal bg shape */
-    border-top-right-radius: 120px; /* Big rounded corner */
-    z-index: 0;
-}
-
-.cns-main-img {
-    border-radius: 50%;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-    background-color: transparent;
-    z-index: 1;
-}
-
 .cns-decor-shapes {
     position: absolute;
-    left: 20px;
+    left: -24px;
     bottom: 50px;
     z-index: 2;
 }

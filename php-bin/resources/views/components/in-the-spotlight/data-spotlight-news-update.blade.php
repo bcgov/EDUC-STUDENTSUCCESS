@@ -3,8 +3,8 @@
 <div class="background-color">
 <section class="container news-update-section my-5" id="dataSpotlightNewsUpdate">
     <div class="row mb-4">
-        <div class="col-12">
-            <h2 class="news-title"><span class="title-highlight">Edudata News</span> + Updates</h2>
+        <div class="news-title-wrapper">
+            <h2 class="news-title"><span class="heading-highlight">Edudata News + Updates</span></h2>
         </div>
     </div>
 
@@ -25,7 +25,7 @@
                     <div class="col-lg-4 col-md-6">
                         <div class="news-card">
                             <div class="news-img-wrapper">
-                                <img src="https://placehold.co/400x250/e0e0e0/666666?text=Meeting+Data" alt="Meeting Data Discussion">
+                                <img src="/img/refresh-img/spotlight-meeting-data.png" alt="Meeting Data Discussion">
                                 <div class="news-pin-wrapper">
                                     <div class="news-pin-outline"></div>
                                     <div class="news-pin"></div>
@@ -44,7 +44,7 @@
                     <div class="col-lg-4 col-md-6">
                         <div class="news-card">
                             <div class="news-img-wrapper">
-                                <img src="https://placehold.co/400x250/e0e0e0/666666?text=Enrolment+Data" alt="Enrolment Data Release">
+                                <img src="/img/refresh-img/spotlight-enrolment-data.png" alt="Enrolment Data Release">
                                 <div class="news-pin-wrapper">
                                     <div class="news-pin-outline"></div>
                                     <div class="news-pin"></div>
@@ -63,7 +63,7 @@
                     <div class="col-lg-4 col-md-6 d-none d-lg-block">
                         <div class="news-card">
                             <div class="news-img-wrapper">
-                                <img src="https://placehold.co/400x250/e0e0e0/666666?text=Report+2025" alt="How Are We Doing Report">
+                                <img src="/img/refresh-img/spotlight-report-2025.png" alt="How Are We Doing Report">
                                 <div class="news-pin-wrapper">
                                     <div class="news-pin-outline"></div>
                                     <div class="news-pin"></div>

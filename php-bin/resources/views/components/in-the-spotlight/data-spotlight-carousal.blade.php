@@ -2,19 +2,8 @@
 <link href="/css/data-spotlight-carousal.css" rel="stylesheet" type="text/css">
 
 <section class="container data-spotlight-section my-5" id="dataSpotlightCarousal">
-    
-    <!-- Row 1: Top Links -->
-    <div class="row ds-top-links">
-        <div class="col-12 d-flex flex-wrap gap-3">
-            <a href="#" class="search-btn-blue">HEAR THE LATEST - JOIN OUR MAILING LIST +</a>
-            <a href="#" class="search-btn-teal">
-                <img src="https://placehold.co/20x20/transparent/ffffff?text=%" alt="Archive Icon" class="me-2" style="width: 20px;">
-                IN THE SPOTLIGHT ARCHIVE &rarr;
-            </a>
-        </div>
-    </div>
 
-    <!-- Row 2: Carousel Content -->
+    <!-- Carousel Content -->
     <div class="position-relative ds-carousel-wrapper">
         
         <!-- Left Arrow -->
@@ -31,23 +20,19 @@
                     <!-- Left Column: Text Content -->
                     <div class="col-lg-6 pe-lg-5">
                         <div class="ds-title-wrapper">
-                            <h2 class="ds-title">Data <span class="ds-highlight">Spotlight</span></h2>
+                            <h2 class="ds-title"> <span class="heading-highlight">Data Spotlight</span></h2>
                         </div>
                         <h3 class="ds-subtitle">Student Success has a fresh new look &ndash; shaped by you.</h3>
                         <p class="ds-paragraph">The Student Success website has a new look and feel &ndash; same great site, with updated dashboards, visual stories and insights designed to help everyone, from parents to policymakers, support student learning. Find out how we got here and future plans for the site.</p>
-                        <a href="#" class="btn btn-ds-readmore">READ MORE +</a>
+                        <a href="#" class="search-btn-blue w-75">READ MORE +</a>
                     </div>
                     
                     <!-- Right Column: Image Content -->
                     <div class="col-lg-6 mt-4 mt-lg-0">
                         <div class="ds-image-container">
-                            <img src="https://placehold.co/700x450/eeeeee/333333?text=Spotlight+Placeholder+Image" alt="Data Spotlight Reference" class="img-fluid ds-main-img">
-                            
-                            <!-- Decorative Elements -->
-                            <div class="ds-decorative-text">New</div>
-                            <div class="ds-decorative-icon">
-                                <img src="https://placehold.co/40x40/40c4c4/ffffff?text=!" alt="Idea Icon">
-                            </div>
+                            <img src="/img/refresh-img/spotlight-image1.png" alt="Data Spotlight Reference" class="img-fluid">
+                            <!-- Decorative icon overlay -->
+                            <img src="/img/refresh-img/spotlight-icon-1.png" alt="" class="ds-image-icon">
                         </div>
                     </div>
                 </div>
@@ -58,15 +43,17 @@
                 <div class="row align-items-center">
                     <div class="col-lg-6 pe-lg-5">
                         <div class="ds-title-wrapper">
-                            <h2 class="ds-title">Data <span class="ds-highlight">Spotlight</span></h2>
+                            <h2 class="ds-title"><span class="heading-highlight">Data Spotlight</span></h2>
                         </div>
                         <h3 class="ds-subtitle">Discover the newly updated interactive dashboards.</h3>
                         <p class="ds-paragraph">Explore student outcomes, demographic data, and achievement trends over time through our intuitive, refreshed data visualization tools. We have optimized them to perform better on mobile devices too.</p>
-                        <a href="#" class="btn btn-ds-readmore">READ MORE +</a>
+                        <a href="#" class="search-btn-blue w-75">READ MORE +</a>
                     </div>
                     <div class="col-lg-6 mt-4 mt-lg-0">
                         <div class="ds-image-container">
-                            <img src="https://placehold.co/700x450/e0fdfd/003366?text=Dashboards+Preview" alt="Dashboards Preview" class="img-fluid ds-main-img">
+                            <img src="/img/refresh-img/spotlight-image1.png" alt="Dashboards Preview" class="img-fluid">
+                            <!-- Decorative icon overlay -->
+                            <img src="/img/refresh-img/spotlight-icon-1.png" alt="" class="ds-image-icon">
                         </div>
                     </div>
                 </div>
@@ -77,15 +64,17 @@
                 <div class="row align-items-center">
                     <div class="col-lg-6 pe-lg-5">
                         <div class="ds-title-wrapper">
-                            <h2 class="ds-title">Data <span class="ds-highlight">Spotlight</span></h2>
+                            <h2 class="ds-title"><span class="heading-highlight">Data Spotlight</span></h2>
                         </div>
                         <h3 class="ds-subtitle">New reporting tools for educators.</h3>
                         <p class="ds-paragraph">Dive deep into the new capabilities tailored for school district leaders to help analyze school-level data securely and effectively.</p>
-                        <a href="#" class="btn btn-ds-readmore">READ MORE +</a>
+                        <a href="#" class="search-btn-blue w-75">READ MORE +</a>
                     </div>
                     <div class="col-lg-6 mt-4 mt-lg-0">
                         <div class="ds-image-container">
-                            <img src="https://placehold.co/700x450/fff3e0/333333?text=Reporting+Tools" alt="Reporting Tools" class="img-fluid ds-main-img">
+                            <img src="/img/refresh-img/spotlight-image1.png" alt="Reporting Tools" class="img-fluid">
+                            <!-- Decorative icon overlay -->
+                            <img src="/img/refresh-img/spotlight-icon-1.png" alt="" class="ds-image-icon">
                         </div>
                     </div>
                 </div>
@@ -96,15 +85,17 @@
                 <div class="row align-items-center">
                     <div class="col-lg-6 pe-lg-5">
                         <div class="ds-title-wrapper">
-                            <h2 class="ds-title">Data <span class="ds-highlight">Spotlight</span></h2>
+                            <h2 class="ds-title"><span class="heading-highlight">Data Spotlight</span></h2>
                         </div>
                         <h3 class="ds-subtitle">Feedback drives continuous improvement.</h3>
                         <p class="ds-paragraph">Read about how community feedback shaped our current updates and what features are on the roadmap for the next academic year.</p>
-                        <a href="#" class="btn btn-ds-readmore">READ MORE +</a>
+                        <a href="#" class="search-btn-blue w-75">READ MORE +</a>
                     </div>
                     <div class="col-lg-6 mt-4 mt-lg-0">
                         <div class="ds-image-container">
-                            <img src="https://placehold.co/700x450/e8f5e9/333333?text=Community+Feedback" alt="Community Feedback" class="img-fluid ds-main-img">
+                            <img src="/img/refresh-img/spotlight-image1.png" alt="Community Feedback" class="img-fluid">
+                            <!-- Decorative icon overlay -->
+                            <img src="/img/refresh-img/spotlight-icon-1.png" alt="" class="ds-image-icon">
                         </div>
                     </div>
                 </div>

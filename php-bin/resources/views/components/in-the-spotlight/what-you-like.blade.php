@@ -5,7 +5,7 @@
     <div class="row mb-5">
         <div class="col-12">
             <h2 class="wyl-title">
-                <span class="wyl-title-highlight">What Would YOU</span> Like to See?
+                <span class="heading-highlight">What Would YOU</span> Like to See?
             </h2>
         </div>
     </div>
@@ -14,8 +14,7 @@
         <!-- Left Image -->
         <div class="col-md-3 col-lg-2 mb-4 mb-md-0 d-flex justify-content-center justify-content-md-start">
             <div class="wyl-img-wrapper position-relative">
-                <div class="wyl-img-bg"></div>
-                <img src="https://placehold.co/120x120/ffffff/EAA971?text=Icon" alt="Feedback Icon" class="wyl-main-img img-fluid position-relative z-1">
+                <img src="/img/refresh-img/like-to-see-icon.png" alt="like-to-see-icon" class="wyl-main-img img-fluid position-relative z-1">
             </div>
         </div>
         

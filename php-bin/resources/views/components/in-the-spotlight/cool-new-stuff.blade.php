@@ -26,18 +26,11 @@
             <div class="col-lg-6 cns-right-col mt-5 mt-lg-0 position-relative d-flex justify-content-center">
                 <!-- Decorative Graphic -->
                 <div class="cns-graphic-wrapper">
-                    <div class="cns-graphic-bg"></div>
-                    
-                    <img src="https://placehold.co/350x350/ffffff/333333?text=CNS+Placeholder" alt="CNS Logo" class="cns-main-img img-fluid position-relative z-1">
+                    <img src="/img/refresh-img/cns-image.png" alt="CNS Logo" class="img-fluid position-relative z-1">
                     
                     <!-- Decorative side shapes -->
                     <div class="cns-decor-shapes d-flex align-items-center">
-                        <svg width="40" height="80" viewBox="0 0 40 80" class="cns-shape-outline">
-                            <path d="M40 2 A 38 38 0 0 0 40 78" fill="none" stroke="#EAA971" stroke-width="2"/>
-                        </svg>
-                        <svg width="40" height="80" viewBox="0 0 40 80" class="cns-shape-filled">
-                            <path d="M0 0 A 40 40 0 0 1 0 80 Z" fill="#5be3e3" opacity="0.9"/>
-                        </svg>
+                         <img src="/img/refresh-img/cool-new-stuff-icon.png" alt="cool new stuff icon" class="w-50">
                     </div>
                 </div>
             </div>

@@ -11,7 +11,6 @@
 .data-spotlight-section {
     padding: 3rem 0;
     position: relative;
-    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -162,38 +161,24 @@
     margin-bottom: 2rem;
 }
 
-.btn-ds-readmore {
-    background-color: var(--ds-dark-blue);
-    color: #ffffff;
-    font-weight: 600;
-    padding: 10px 24px;
-    border-radius: 4px;
-    text-transform: uppercase;
-    transition: background-color 0.3s;
-    text-decoration: none;
-    display: inline-block;
-}
-
-.btn-ds-readmore:hover {
-    background-color: #0d2140;
-    color: #ffffff;
-}
-
 /* Image (Right Column) */
 .ds-image-container {
     position: relative;
     display: inline-block;
     width: 100%;
-    padding: 10px; 
+    padding: 10px;
 }
 
-.ds-main-img {
-    width: 100%;
-    border-radius: 5px 150px 150px 5px; 
-    object-fit: cover;
+/* Decorative icon overlapping the top-left corner of the slide image */
+.ds-image-icon {
+    position: absolute;
+    top: calc(10px + 5%); /* 10px = container padding */
+    left: 4px;
+    width: 14%;
+    min-width: 48px;
     height: auto;
-    max-height: 400px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    z-index: 2;
+    pointer-events: none;
 }
 
 /* Decorative Elements */

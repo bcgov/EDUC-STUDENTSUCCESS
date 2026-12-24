@@ -63,6 +63,21 @@
     color: #f8f9fa !important;
 }
 
+/* Heading highlight bar (overrides the default in common.css) */
+.ai-section .heading-highlight::after {
+    width: 215px;
+    height: 27px;
+    bottom: -6px;
+}
+
+.ai-left-col .heading-highlight::after {
+    background-color: #22587f;
+}
+
+.ai-right-col .heading-highlight::after {
+    background-color: #72edf1;
+}
+
 /* Left side list */
 .ai-list-item {
     display: flex;

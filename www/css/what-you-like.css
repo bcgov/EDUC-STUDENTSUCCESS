@@ -37,21 +37,6 @@
     position: relative;
 }
 
-.wyl-img-bg {
-    position: absolute;
-    bottom: -10px;
-    left: -20px;
-    width: 100px;
-    height: 100px;
-    background: linear-gradient(135deg, #4ce0e0, #2fb8b8); /* Teal gradient */
-    border-top-right-radius: 90px; /* Quarter circle effect */
-    z-index: 0;
-}
-
-.wyl-main-img {
-    background-color: transparent;
-}
-
 .wyl-desc {
     font-size: 1.05rem;
     line-height: 1.6;
