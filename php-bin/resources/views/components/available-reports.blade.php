@@ -124,7 +124,7 @@
                 </div>
 
                 <div class="col-6 col-md-4 col-lg-1-5 mb-4 report-wrapper highlight" data-categories="intellectual career">
-                    <a href="/reports/grade-to-grade-transition" class="report-card bg-gradient-pink">
+                    <a href="/reports/grade-to-grade-transitions" class="report-card bg-gradient-pink">
                         <img src="/img/refresh-img/grade-to-grade.png" class="report-card-icon" alt="Icon">
                         <h3 class="report-card-title">Grade-to-Grade<br>Transitions</h3>
                     </a>
@@ -148,7 +148,7 @@
 
                 <div class="col-6 col-md-4 col-lg-1-5 mb-4 report-wrapper highlight" data-categories="intellectual human-social focus">
                     <a href="/reports/student-learning-survey" class="report-card bg-gradient-teal">
-                        <img src="/img/refresh-img/student-learning-survey.png" class="report-card-icon" alt="Icon">
+                        <img src="/img/refresh-img/student-learning-survey-icon.png" class="report-card-icon" alt="Icon">
                         <h3 class="report-card-title">Student Learning<br>Survey</h3>
                     </a>
                 </div>

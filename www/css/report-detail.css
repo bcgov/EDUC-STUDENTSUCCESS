@@ -37,12 +37,14 @@
 
 /* Iframe footer overlay – hides the Power BI status bar */
 .fsa-iframe-section,
-.ga-iframe-section {
+.ga-iframe-section,
+.cr-iframe-section {
     position: relative;
 }
 
 .fsa-iframe-section::after,
-.ga-iframe-section::after {
+.ga-iframe-section::after,
+.cr-iframe-section::after {
     content: '';
     position: absolute;
     bottom: 0;
@@ -139,22 +141,25 @@
 }
 
 /* =============================================
-   GA (Graduation Assessment) Styles
+   GA (Graduation Assessment) & CR (Completion Rate) Styles
    ============================================= */
 
-.ga-report-iframe {
+.ga-report-iframe,
+.cr-report-iframe {
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 9;
     border: none;
 }
 
-.ga-toggle-buttons {
+.ga-toggle-buttons,
+.cr-toggle-buttons {
     display: flex;
     gap: 0;
 }
 
-.btn-ga-toggle {
+.btn-ga-toggle,
+.btn-cr-toggle {
     background-color: #f4f6f9;
     color: #003366;
     border: 1px solid #e0e0e0;
@@ -167,37 +172,44 @@
     cursor: pointer;
 }
 
-.btn-ga-toggle:first-child {
+.btn-ga-toggle:first-child,
+.btn-cr-toggle:first-child {
     border-radius: 3px 0 0 3px;
 }
 
-.btn-ga-toggle:last-child {
+.btn-ga-toggle:last-child,
+.btn-cr-toggle:last-child {
     border-radius: 0 3px 16px 0;
 }
 
-.btn-ga-toggle:hover {
+.btn-ga-toggle:hover,
+.btn-cr-toggle:hover {
     background-color: #e0fdfd;
     color: #003366;
 }
 
-.btn-ga-toggle.active {
+.btn-ga-toggle.active,
+.btn-cr-toggle.active {
     background-color: #003366;
     color: #ffffff;
     border-color: #003366;
 }
 
 /* Show More / Hide collapsible */
-.ga-collapsible {
+.ga-collapsible,
+.cr-collapsible {
     max-height: 0;
     overflow: hidden;
     transition: max-height 0.4s ease;
 }
 
-.ga-collapsible.expanded {
+.ga-collapsible.expanded,
+.cr-collapsible.expanded {
     max-height: 5000px;
 }
 
-.btn-ga-show-more {
+.btn-ga-show-more,
+.btn-cr-show-more {
     background-color: #003366;
     color: #ffffff;
     border: none;
@@ -211,18 +223,21 @@
     cursor: pointer;
 }
 
-.btn-ga-show-more:hover {
+.btn-ga-show-more:hover,
+.btn-cr-show-more:hover {
     background-color: #0d2140;
     color: #ffffff;
 }
 
-.ga-chevron-icon {
+.ga-chevron-icon,
+.cr-chevron-icon {
     display: inline-block;
     margin-left: 8px;
     font-size: 0.75rem;
     transition: transform 0.3s ease;
 }
 
-.ga-chevron-icon.rotated {
+.ga-chevron-icon.rotated,
+.cr-chevron-icon.rotated {
     transform: rotate(180deg);
 }

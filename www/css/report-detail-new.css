@@ -1,0 +1,145 @@
+/* =============================================
+   Report Detail Page Styles
+
+   Loaded by: php-bin/resources/views/pages/report-detail.blade.php
+   Also used by: php-bin/resources/views/components/reports/toggle-report.blade.php
+   Iframe URLs are not set here; see EMBED_URLS in
+   php-bin/app/Http/Controllers/ReportsController.php
+
+   This file replaces report-detail.css, which is no longer loaded.
+   ============================================= */
+
+/* --- Default report iframe --- */
+#report-iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+/* Default iframe footer overlay */
+#report-iframe-wrapper {
+    position: relative;
+}
+
+#report-iframe-wrapper::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 67px;
+    background: white;
+    pointer-events: none;
+}
+
+/* --- Default page selector --- */
+#page-selector {
+    max-width: 300px;
+}
+
+/* =============================================
+   Shared toggle report styles (FSA, Graduation Assessment, Completion Rate)
+   ============================================= */
+
+/* Iframe footer overlay – hides the Power BI status bar */
+.report-iframe-section {
+    position: relative;
+}
+
+.report-iframe-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 67px;
+    background: white;
+    pointer-events: none;       /* allow clicks to pass through if needed */
+}
+
+.report-iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+.report-toggle-buttons {
+    display: flex;
+    gap: 0;
+}
+
+.btn-report-toggle {
+    background-color: #f4f6f9;
+    color: #003366;
+    border: 1px solid #e0e0e0;
+    padding: 10px 24px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-report-toggle:first-child {
+    border-radius: 3px 0 0 3px;
+}
+
+.btn-report-toggle:last-child {
+    border-radius: 0 3px 16px 0;
+}
+
+.btn-report-toggle:hover {
+    background-color: #e0fdfd;
+    color: #003366;
+}
+
+.btn-report-toggle.active {
+    background-color: #003366;
+    color: #ffffff;
+    border-color: #003366;
+}
+
+/* Show More / Hide collapsible (script in toggle-report.blade.php adds .expanded) */
+.report-collapsible {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.report-collapsible.expanded {
+    max-height: 5000px;         /* must be taller than the content, or the bottom is cut off */
+}
+
+.btn-report-show-more {
+    background-color: #003366;
+    color: #ffffff;
+    border: none;
+    padding: 10px 30px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border-radius: 3px 3px 16px 3px;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-report-show-more:hover {
+    background-color: #0d2140;
+    color: #ffffff;
+}
+
+.report-chevron-icon {
+    display: inline-block;
+    margin-left: 8px;
+    font-size: 0.75rem;
+    transition: transform 0.3s ease;
+}
+
+.report-chevron-icon.rotated {
+    transform: rotate(180deg);
+}
+
