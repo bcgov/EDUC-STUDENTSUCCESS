@@ -1,143 +1,97 @@
-<section id="about">
-    <div style="position:relative;">
+{{-- ===== Overview of B.C. Public School Data: topic selector + Power BI reports =====
+     Included by: resources/views/pages/index.blade.php, resources/views/errors/404.blade.php
+     Styles: www/css/about-this-website.css
+     To add or change a topic, edit $overviewTopics. The first topic is shown on page load;
+     the other reports only load when they are selected. --}}
+@php
+    $overviewTopics = [
+        [
+            'id' => 'enrollment-info',
+            'label' => 'Enrolment',
+            'url' => 'https://app.powerbi.com/view?r=eyJrIjoiYmE1NmU4NzAtZjBiZS00YjY4LTk2M2MtNjg1M2E3ODk4MzM4IiwidCI6IjZmZGI1MjAwLTNkMGQtNGE4YS1iMDM2LWQzNjg1ZTM1OWFkYyJ9&pageName=aabfe22793c0c6deec19',
+        ],
+        [
+            'id' => 'completion-rate',
+            'label' => 'Completion Rate',
+            'url' => 'https://app.powerbi.com/view?r=eyJrIjoiNGViYWZhM2UtNDE5My00NTc2LThkMzEtOTlmMTkxMThhMmZjIiwidCI6IjZmZGI1MjAwLTNkMGQtNGE4YS1iMDM2LWQzNjg1ZTM1OWFkYyJ9&pageName=bb597b00d8e7047e2da5',
+        ],
+        [
+            'id' => 'grade-4-7-fsa',
+            'label' => 'Foundation Skills Assessment',
+            'url' => 'https://app.powerbi.com/view?r=eyJrIjoiZTY5YTdlNDEtNThhNy00NjkzLWJhNTUtNzI5YzM3MDJmMjk1IiwidCI6IjZmZGI1MjAwLTNkMGQtNGE4YS1iMDM2LWQzNjg1ZTM1OWFkYyJ9&pageName=bb597b00d8e7047e2da5',
+        ],
+        [
+            'id' => 'provincial-assessments',
+            'label' => 'Graduation Assessment',
+            'url' => 'https://app.powerbi.com/view?r=eyJrIjoiYzUyMDc1NzYtMTc1My00OThhLTgzNTQtMTYwODRkMDgyNTNmIiwidCI6IjZmZGI1MjAwLTNkMGQtNGE4YS1iMDM2LWQzNjg1ZTM1OWFkYyJ9&pageName=bb597b00d8e7047e2da5',
+        ],
+        [
+            'id' => 'students-satisfaction-survey',
+            'label' => 'Student Learning Survey',
+            'url' => 'https://app.powerbi.com/view?r=eyJrIjoiZDRlNDI3MjUtNzAzNi00ODMzLThlMzItNDI3YTkzYzFiOTdjIiwidCI6IjZmZGI1MjAwLTNkMGQtNGE4YS1iMDM2LWQzNjg1ZTM1OWFkYyJ9&pageName=273ed8910ac4fb02cf0b',
+        ],
+    ];
+@endphp
 <link href="/css/about-this-website.css" rel="stylesheet" type="text/css">
 
-        <div class="container">
-            <h2 id="dashboard" class="about-title" style="text-align:left;"><span class="about-heading-highlight">Overview of B.C. Public School Data</span></h2>
-        </div>
-        <div class="container">
-            <div class="row frontPage-charts justify-content-center">
-                <div id="stp" style="display:block" class="col-md-8">
-                    <iframe scrolling="no" height="535px" id="homeFrameId-6" class="tableau-embed"
-                    src='//public.tableau.com/views/ESDR_PROVINCE/12_STP_P?:showVizHome=no&amp;:display_share=no&amp;:embed=true&amp;:toolbar=no&amp;:device=desktop&amp;'
-                    style='border:none'></iframe>
-                <div style="background:white;margin-top: -49px;position:absolute;height: 27px;width: 100%;"></div>
-            </div>
-            <div id="enrollment-info" style="display: none" class="col-md-8">
-                <iframe scrolling="no" height="535px" id="homeFrameId-1" class="tableau-embed"
-                    src="//public.tableau.com/views/ESDR_PROVINCE/2_Enrolment_P?:showVizHome=no&amp;:display_share=no&amp;:embed=true&amp;:toolbar=no&amp;:device=desktop&amp;"></iframe>
-                <div style="background:white;margin-top: -49px;position:absolute;height: 27px;width: 100%;"></div>
-            </div>
-            <div id="completion-rate" style="display:none" class="col-md-8">
-                <iframe scrolling="no" height="535px" id="homeFrameId-2" class="tableau-embed"
-                    src="//public.tableau.com/views/ESDR_PROVINCE/5_CompRate_P?:showVizHome=no&amp;:display_share=no&amp;:embed=true&amp;:toolbar=no&amp;:device=desktop&amp;"></iframe>
-                <div style="background:white;margin-top: -49px;position:absolute;height: 27px;width: 100%;"></div>
-            </div>
-            <div id="grade-4-7-fsa" style="display:none" class="col-md-8">
-                <iframe scrolling="no" height="535px" id="homeFrameId-3" class="tableau-embed"
-                    src="//public.tableau.com/views/ESDR_PROVINCE/P_7_FSA_P?:showVizHome=no&amp;:display_share=no&amp;:embed=true&amp;:toolbar=no&amp;:device=desktop&amp;"></iframe>
-                <div style="background:white;margin-top: -49px;position:absolute;height: 27px;width: 100%;"></div>
-            </div>
-            <div id="provincial-assessments" style="display:none" class="col-md-8">
-                <iframe scrolling="no" height="535px" id="homeFrameId-4" class="tableau-embed"
-                    src="//public.tableau.com/views/ESDR_PROVINCE/13_Assessments_P?:showVizHome=no&amp;:display_share=no&amp;:embed=true&amp;:toolbar=no&amp;:device=desktop&amp;"></iframe>
-                <div style="background:white;margin-top: -49px;position:absolute;height: 27px;width: 100%;"></div>
-            </div>
-            <div id="students-satisfaction-survey" style="display:none" class="col-md-8">
-                <iframe scrolling="no" height="535px" id="homeFrameId-5" class="tableau-embed"
-                    src="//public.tableau.com/views/ESDR_PROVINCE/11_SatSurv_P?:showVizHome=no&amp;:display_share=no&amp;:embed=true&amp;:toolbar=no&amp;:device=desktop&amp;"></iframe>
-                <div style="background:white;margin-top: -49px;position:absolute;height: 27px;width: 100%;"></div>
-            </div>
+<section id="about" class="data-overview-section" aria-labelledby="dashboard">
+    <div class="container">
+        <h2 id="dashboard" class="data-overview-title"><span class="heading-highlight">Overview of B.C. Public School Data</span></h2>
 
-            <div class="col-md-2 frontPage-radio" style="margin-top:67px;">
-                <ul style="display: inline-block;">
-                    <li style="list-style: none;"><input type="radio" onclick="javascript:yesnoCheck();" name="yesno"
-                            id="stp-check" checked="checked"> Post-Secondary <br><span
-                            style="margin-left: 16px;">Transitions</span></li>
-                    <li style="list-style: none;"><input type="radio" onclick="javascript:yesnoCheck();" name="yesno"
-                            id="enrollment-info-check"> Enrolment</li>
-                    <li style="list-style: none;"><input type="radio" onclick="javascript:yesnoCheck();" name="yesno"
-                            id="completion-rate-check"> Completion Rate</li>
-                    <li style="list-style: none;"><input type="radio" onclick="javascript:yesnoCheck();" name="yesno"
-                            id="grade-4-7-fsa-check"> Foundation Skills <br><span
-                            style="margin-left: 16px;">Assessment</span></li>
-                    <li style="list-style: none;"><input type="radio" onclick="javascript:yesnoCheck();" name="yesno"
-                            id="provincial-assessments-check"> Graduation Assessment</li>
-                    <li style="list-style: none;"><input type="radio" onclick="javascript:yesnoCheck();" name="yesno"
-                            id="students-satisfaction-survey-check"> Students Learning Survey</li>
+        <div class="data-overview-layout">
+            <!-- Topic selector -->
+            <fieldset class="data-overview-topics">
+                <legend class="data-overview-legend">Choose a topic</legend>
+                <div class="data-overview-options">
+                    @foreach($overviewTopics as $index => $topic)
+                        <div class="data-overview-option">
+                            <input type="radio" name="data-overview-topic" autocomplete="off"
+                                   id="{{ $topic['id'] }}-check"
+                                   value="{{ $topic['id'] }}"
+                                   {{ $index === 0 ? 'checked' : '' }}>
+                            <label for="{{ $topic['id'] }}-check">{{ $topic['label'] }}</label>
+                        </div>
+                    @endforeach
+                </div>
+            </fieldset>
 
-                </ul>
+            <!-- Reports -->
+            <div class="data-overview-card">
+                <p class="data-overview-hint">Scroll sideways to see the full chart.</p>
+                @foreach($overviewTopics as $index => $topic)
+                    <div id="{{ $topic['id'] }}" class="data-overview-panel" role="region" tabindex="0"
+                         aria-label="{{ $topic['label'] }} chart" {{ $index === 0 ? '' : 'hidden' }}>
+                        <div class="data-overview-crop">
+                            <iframe class="data-overview-iframe"
+                                    title="{{ $topic['label'] }} report"
+                                    {{ $index === 0 ? 'src' : 'data-src' }}="{{ $topic['url'] }}"></iframe>
+                        </div>
+                    </div>
+                @endforeach
             </div>
         </div>
-        </div>
-        <!-- </div> -->
+
+        <a class="search-btn-blue" href="/reporting">LEARN MORE +</a>
     </div>
+</section>
 
-    <div class="container" style="position: relative;"><a class="btn btn-primary btn-lg" href="/reporting">LEARN MORE
-            +</a></div>
-    <script type="text/javascript">
-        // Define the yesnoCheck function outside window.onload
-        function yesnoCheck() {
-            const mappings = [{
-                    checkId: 'enrollment-info-check',
-                    contentId: 'enrollment-info'
-                },
-                {
-                    checkId: 'completion-rate-check',
-                    contentId: 'completion-rate'
-                },
-                {
-                    checkId: 'grade-4-7-fsa-check',
-                    contentId: 'grade-4-7-fsa'
-                },
-                {
-                    checkId: 'provincial-assessments-check',
-                    contentId: 'provincial-assessments'
-                },
-                {
-                    checkId: 'students-satisfaction-survey-check',
-                    contentId: 'students-satisfaction-survey'
-                },
-                {
-                    checkId: 'stp-check',
-                    contentId: 'stp'
-                },
-            ];
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var section = document.getElementById('about');
+        var panels  = section.querySelectorAll('.data-overview-panel');
 
-            mappings.forEach(({
-                checkId,
-                contentId
-            }) => {
-                const checkbox = document.getElementById(checkId);
-                const content = document.getElementById(contentId);
-                if (checkbox && content) {
-                    content.style.display = checkbox.checked ? 'block' : 'none';
-                } else {
-                    console.error(`Element with ID "${checkId}" or "${contentId}" not found.`);
+        section.querySelectorAll('input[name="data-overview-topic"]').forEach(function (radio) {
+            radio.addEventListener('change', function () {
+                panels.forEach(function (panel) {
+                    panel.hidden = panel.id !== radio.value;
+                });
+
+                // Load the report the first time its topic is selected
+                var iframe = document.getElementById(radio.value).querySelector('iframe');
+                if (!iframe.src) {
+                    iframe.src = iframe.getAttribute('data-src');
                 }
             });
-        }
-
-        // Wrap the function in window.onload
-        window.onload = function() {
-            // Call yesnoCheck on page load
-            yesnoCheck();
-
-            // Attach yesnoCheck to checkbox change events
-            document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
-                checkbox.addEventListener('change', yesnoCheck);
-            });
-        };
-    </script>
-    <script type="text/javascript">
-        window.onload = function() {
-            let myiFrame = document.getElementById("homeFrameId-6");
-
-            if (myiFrame) {
-                myiFrame.onload = function() { // Ensure iframe content is fully loaded
-                    let doc = myiFrame.contentDocument;
-
-                    if (doc && doc.body) {
-                        doc.body.innerHTML +=
-                            '<style>.tab-toolbar.public.tab-fill.tab-widget {background: blue;}</style>';
-                    } else {
-                        console.error("Iframe document or body is not accessible.");
-                    }
-                };
-            } else {
-                console.error("Iframe with ID 'homeFrameId-6' not found.");
-            }
-
-        };
-    </script>
-</section>
+        });
+    });
+</script>
